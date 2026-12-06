@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="art" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration inspired by island heritage">
+    <rect width="400" height="240" fill="#c6d7cf"/>
+    <path fill="#80a27e" d="M0 155L95 45 170 125 265 24 400 145V240H0Z"/>
+    <path fill="#416d4b" d="M0 180L100 120 245 150 400 80V240H0Z"/>
+    <path fill="#aaab92" d="M50 140H295V185H50Z"/>
+    <path fill="#d4c7a3" d="M100 85H260V145H100Z"/>
+    <path fill="#c5b797" d="M90 70H115V100H90ZM150 70H175V100H150ZM210 70H235V100H210ZM250 70H275V100H250Z"/>
+    <path fill="#3c4c3f" d="M164 145V118A16 16 0 0 1 196 118V145Z"/>
+    <path fill="#d9c79b" d="M165 185H190L240 240H105Z"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="art" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of sunset beach dining">
+    <rect width="400" height="240" fill="#efc29b"/>
+    <circle cx="270" cy="90" r="49" fill="#ffe6b0"/>
+    <path fill="#7b9b98" d="M0 120H400V240H0Z"/>
+    <path fill="#dfc5a0" d="M0 170Q160 150 400 185V240H0Z"/>
+    <path fill="#fff2d7" d="M105 162H265L287 181H90Z"/>
+    <path stroke="#654d3a" stroke-width="6" d="M111 181L100 222M266 181L280 222"/>
+    <path stroke="#f9edca" stroke-width="3" d="M100 112V163M265 112V163M100 112Q183 145 265 112" fill="none"/>
+    <g fill="#fff8ca">
+        <circle cx="130" cy="125" r="4"/>
+        <circle cx="160" cy="133" r="4"/>
+        <circle cx="195" cy="133" r="4"/>
+        <circle cx="230" cy="125" r="4"/>
+    </g>
+    <path fill="#4e6550" d="M0 0Q65 20 115 0Q65 55 0 45Z"/>
+</svg>

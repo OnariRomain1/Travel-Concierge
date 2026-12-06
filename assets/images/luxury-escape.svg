@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="art" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a coastal resort">
+    <rect width="400" height="240" fill="#c2d9ca"/>
+    <circle cx="315" cy="45" r="27" fill="#f7d6a0"/>
+    <path fill="#4e8979" d="M0 100L90 44 180 111 270 85 400 115V240H0Z"/>
+    <path fill="#58aaa5" d="M0 125H400V240H0Z"/>
+    <path fill="#e8d5ae" d="M0 175H400V240H0Z"/>
+    <path fill="#f9f2dc" d="M45 107H210V183H45Z"/>
+    <path fill="#905c3f" d="M30 107L127 54 225 107Z"/>
+    <path fill="#275b59" d="M70 123H105V183H70ZM144 123H184V160H144Z"/>
+    <path fill="#64c4c1" d="M230 190H380L400 230H195Z"/>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMid slice">
+    <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+            <stop stop-color="#87bcc0"/>
+            <stop offset="1" stop-color="#f7d49a"/>
+        </linearGradient>
+        <linearGradient id="sea" x2="0" y2="1">
+            <stop stop-color="#338f95"/>
+            <stop offset="1" stop-color="#70cfc0"/>
+        </linearGradient>
+        <linearGradient id="land" x2="0" y2="1">
+            <stop stop-color="#6d9560"/>
+            <stop offset="1" stop-color="#244c39"/>
+        </linearGradient>
+    </defs>
+    <path fill="url(#sky)" d="M0 0H1440V700H0Z"/>
+    <circle cx="1160" cy="165" r="76" fill="#ffe6ad"/>
+    <path fill="url(#sea)" d="M0 290H1440V700H0Z"/>
+    <path fill="#678d78" d="M0 310L110 220 220 270 340 160 430 260 540 300 680 310Z"/>
+    <path fill="#ead6a2" d="M1440 290Q1270 330 1160 415T905 490Q800 520 875 575T1100 700H1440Z"/>
+    <path fill="url(#land)" d="M1440 250Q1340 220 1260 290T1120 390Q1050 440 920 475T930 550Q1050 615 1190 700H1440Z"/>
+    <g fill="none" stroke="#d9f2d9" opacity=".55" stroke-width="2">
+        <path d="M730 440q100 18 180 0M660 490q60 15 110 0M1040 620q60 15 100 0M440 580q110 25 240 0M1180 352q45 8 75 0"/>
+    </g>
+    <path d="M1320 700Q1290 520 1340 390" fill="none" stroke="#263f32" stroke-width="17"/>
+    <g fill="#263f32">
+        <path d="M1340 390Q1230 310 1150 390Q1250 350 1340 390M1340 390Q1280 245 1210 270Q1280 310 1340 390M1340 390Q1390 265 1440 280V320Q1385 330 1340 390M1340 390Q1420 350 1440 420V455Q1400 402 1340 390M1340 390Q1260 380 1210 470Q1280 420 1340 390"/>
+    </g>
+</svg>

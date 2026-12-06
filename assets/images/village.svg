@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="art" viewBox="0 0 500 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated Caribbean village">
+    <rect width="500" height="380" fill="#a5c8c2"/>
+    <path fill="#678d68" d="M0 210L130 60 255 210 350 92 500 200V380H0Z"/>
+    <path fill="#a9bf85" d="M0 260Q250 175 500 240V380H0Z"/>
+    <g stroke="#fff0d2" stroke-width="5">
+        <path fill="#d5a04f" d="M40 190H175V295H40Z"/>
+        <path fill="#985e42" d="M25 190L108 135 190 190Z"/>
+        <path fill="#e4bd99" d="M220 170H370V280H220Z"/>
+        <path fill="#586f56" d="M205 170L295 110 385 170Z"/>
+    </g>
+    <g fill="#30584e">
+        <path d="M62 210H90V240H62ZM124 210H152V240H124ZM93 250H120V295H93ZM245 190H275V220H245ZM315 190H345V220H315ZM282 230H310V280H282Z"/>
+    </g>
+    <path fill="#e7d5b1" d="M0 320Q250 270 500 300V380H0Z"/>
+</svg>

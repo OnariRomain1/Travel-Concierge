@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <title>Tatiana's | St. Kitts Travel &amp; Concierge</title>
+        <link href="css/styles.css" rel="stylesheet">
+    </head>
+    <body>
+        <!-- Site header and navigation -->
+        <header>
+            <a class="brand" href="#home">✳ Tatiana's <small>TRAVEL &amp; CONCIERGE</small></a>
+            <button aria-controls="nav" aria-expanded="false" class="menu" type="button">Menu</button>
+            <nav id="nav">
+                <a href="#home">Home</a>
+                <a href="#experiences">Experiences</a>
+                <a href="#about">Our story</a>
+                <a href="#services">Services</a>
+                <a class="btn" href="#plan">Plan your trip</a>
+            </nav>
+        </header>
+        <main id="home">
+            <!-- Hero section -->
+            <section class="hero">
+                <img alt="" class="hero-art" src="assets/images/hero.svg">
+                <div class="hero-content">
+                    <div class="eyebrow">
+                        St. Kitts & Nevis
+                    </div>
+                    <h1>Discover the island.<br><i>Feel at home.</i></h1>
+                    <p>Personalized escapes, meaningful local experiences and thoughtful travel planning, inspired by our island roots.</p>
+                    <a class="btn" href="#plan">Plan my escape</a>
+                    <a class="btn secondary" href="#experiences">Explore experiences</a>
+                    <div class="prototype">
+                        CONCEPT WEBSITE · ILLUSTRATED DESTINATION SCENERY
+                    </div>
+                </div>
+            </section>
+            <!-- Brand highlights -->
+            <div class="strip">
+                <span>✳ Tailored itineraries</span>
+                <span>✳ Island heritage</span>
+                <span>✳ Personal concierge</span>
+            </div>
+            <!-- Vacation packages -->
+            <section class="section" id="experiences">
+                <div class="section-heading">
+                    <div class="eyebrow">
+                        Your island, your way
+                    </div>
+                    <h2>Find your perfect escape.</h2>
+                    <p class="muted">Three ways to experience the island, each customizable to your travel style.</p>
+                </div>
+                <div class="cards">
+                    <article class="card">
+                        <img alt="Illustration of a coastal resort" class="art" src="assets/images/st.-kitts-things-to-do-header-image-beach-1200x593.jpg">
+                        <div class="card-body">
+                            <span class="tag">Relax &amp; recharge</span>
+                            <h3>Luxury Kittitian Escape</h3>
+                            <p>Beautiful stays, private transfers, spa experiences and sunset dining.</p>
+                            <button class="text-btn" data-trip="Luxury Kittitian Escape" type="button">Explore this escape →</button>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img alt="Illustration inspired by island heritage" class="art" src="assets/images/VacationStockImage1.jpeg">
+                        <div class="card-body">
+                            <span class="tag">Culture &amp; discovery</span>
+                            <h3>Back to Our Roots</h3>
+                            <p>Discover local food, island history, landscapes and cultural traditions.</p>
+                            <button class="text-btn" data-trip="Back to Our Roots" type="button">Explore this escape →</button>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <img alt="Illustration of sunset beach dining" class="art" src="assets/images/Celebration.jpg">
+                        <div class="card-body">
+                            <span class="tag">Make memories</span>
+                            <h3>Celebrate in Paradise</h3>
+                            <p>Birthdays, anniversaries and family reunions with personalized coordination.</p>
+                            <button class="text-btn" data-trip="Celebrate in Paradise" type="button">Explore this escape →</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <!-- Our story -->
+            <section class="section split" id="about">
+                <img alt="Illustrated Caribbean village" class="art" src="assets/images/Culture.jpeg">
+                <div>
+                    <div class="eyebrow">
+                        Our story
+                    </div>
+                    <h2>Rooted in island culture.</h2>
+                    <p>Island Roots is a travel concierge concept inspired by a connection to St. Kitts. We believe a memorable vacation is about more than where you stay: it's the people, the flavors and the stories you discover along the way.</p>
+                    <p>Our vision is to make planning your island escape personal, approachable and effortless.</p>
+                    <a class="btn" href="#plan">Let's plan your visit</a>
+                </div>
+            </section>
+            <!-- Concierge services -->
+            <section class="section" id="services">
+                <div class="section-heading">
+                    <div class="eyebrow">
+                        Designed around you
+                    </div>
+                    <h2>Leave the details to us.</h2>
+                </div>
+                <div class="services">
+                    <div class="service">
+                        <strong>01 / Custom itineraries</strong>
+                        <p class="muted">A trip shaped around your interests, time and budget.</p>
+                    </div>
+                    <div class="service">
+                        <strong>02 / Accommodation guidance</strong>
+                        <p class="muted">Explore options for resorts, hotels and private villas.</p>
+                    </div>
+                    <div class="service">
+                        <strong>03 / Local experiences</strong>
+                        <p class="muted">Discover island culture, food, beaches and outdoor adventures.</p>
+                    </div>
+                    <div class="service">
+                        <strong>04 / Celebration coordination</strong>
+                        <p class="muted">Make special occasions feel personal and memorable.</p>
+                    </div>
+                </div>
+            </section>
+            <!-- Travel inquiry form -->
+            <section class="inquiry" id="plan">
+                <div class="section">
+                    <div>
+                        <div class="eyebrow">
+                            Your journey starts here
+                        </div>
+                        <h2>Tell us about your dream trip.</h2>
+                        <p>Share a few details about your ideal St. Kitts getaway. This demonstration shows how a personalized travel inquiry could work.</p>
+                    </div>
+                    <form id="trip-form">
+                        <label>
+                            Name
+                            <input autocomplete="name" name="name" placeholder="Your name" required="">
+                        </label>
+                        <label>
+                            Email
+                            <input autocomplete="email" name="email" placeholder="you@example.com" required="" type="email">
+                        </label>
+                        <label>
+                            Travel date
+                            <input name="date" required="" type="date">
+                        </label>
+                        <label>
+                            Travelers
+                            <input max="100" min="1" name="travelers" required="" type="number" value="2">
+                        </label>
+                        <label class="full">
+                            Experience
+                            <select name="experience" id="experience">
+                                <option>Custom itinerary</option>
+                                <option>Luxury Kittitian Escape</option>
+                                <option>Back to Our Roots</option>
+                                <option>Celebrate in Paradise</option>
+                            </select>
+                        </label>
+                        <label class="full">
+                            Estimated trip budget (USD)
+                            <select name="budget" required="">
+                                <option value="">Select a range</option>
+                                <option>Under $1,500</option>
+                                <option>$1,500–$3,000</option>
+                                <option>$3,000–$5,000</option>
+                                <option>$5,000+</option>
+                            </select>
+                        </label>
+                        <label class="full">
+                            Anything else?
+                            <textarea name="notes" placeholder="Interests, celebrations, or special requests" rows="3"></textarea>
+                        </label>
+                        <button class="full" type="submit">Preview my inquiry →</button>
+                        <p class="full note">Prototype only. No information is sent or stored. No booking or payment is made.</p>
+                        <p class="full" hidden="" id="result" role="status"></p>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <!-- Site footer -->
+        <footer>
+            <span>Island Roots · Travel &amp; Concierge</span>
+            <span>Concept prototype · No live bookings</span>
+            <a href="#home">Back to top ↑</a>
+        </footer>
+        <script src="js/main.js" defer></script>
+    </body>
+</html>
